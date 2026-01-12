@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  /* Neutros - Fundo Branco Claro */
+  --background: #fcfcfd;
+  --foreground: #1a1f2e;
+  
+  /* Primária - Azul Claro Suave */
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --primary-muted: #eff6ff;
+  
+  /* Bordas e Detalhes */
+  --border: #e5e7eb;
+  --input: #f3f4f6;
+  --ring: rgba(59, 130, 246, 0.2);
+
+  /* Border Radius Padrão */
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-muted: var(--primary-muted);
+  --color-border: var(--border);
+  --font-sans: 'Inter', var(--font-geist-sans), sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --border: #1e293b;
+    --primary-muted: #1e293b;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Utilitários de Design */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+}
